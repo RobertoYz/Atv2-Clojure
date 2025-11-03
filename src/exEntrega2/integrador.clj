@@ -1,5 +1,4 @@
-(ns exEntrega2.integrador
-  (:gen-class))
+(ns exEntrega2.integrador)
 
 (def NOTA-APROVACAO 7.0)
 
